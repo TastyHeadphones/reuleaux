@@ -91,7 +91,7 @@ More in [`examples/examples.py`](examples/examples.py) (exomoon eclipse ratio, d
 3. Walk the boundary counter-clockwise, arc by arc.
 4. Apply Green's theorem per arc. The central angle comes from one `atan2`, so long arcs need no special case, and thin segments use a Taylor series so nothing cancels.
 
-The derivation, proofs and benchmarks are in [`paper/paper.pdf`](paper/paper.pdf); working notes are in [`docs/notes.md`](docs/notes.md).
+The derivation, proofs and benchmarks are in [`paper/paper.pdf`](paper/paper.pdf) ([arXiv:2611.31456](https://arxiv.org/abs/2611.31456)); working notes are in [`docs/notes.md`](docs/notes.md).
 
 ## Tests and benchmarks
 
@@ -111,7 +111,22 @@ All my repositories embrace collaboration between humans and AI. Contributions a
 
 ## Citing
 
-Please cite the accompanying paper (in preparation); details are in [`CITATION.cff`](CITATION.cff).
+Please cite the accompanying paper, [Hippke & Heller (2026), *An exact and fast solution for the common overlap of three disks in mutual transits and eclipses*](https://arxiv.org/abs/2611.31456); details are in [`CITATION.cff`](CITATION.cff).
+
+```
+@ARTICLE{2026arXiv261131456H,
+       author = {{Hippke}, Michael and {Heller}, Ren{\'e}},
+        title = "{An exact and fast solution for the common overlap of three disks in mutual transits and eclipses}",
+      journal = {arXiv e-prints},
+         year = 2026,
+        month = nov,
+          eid = {arXiv:2611.31456},
+        pages = {arXiv:2611.31456},
+archivePrefix = {arXiv},
+       eprint = {2611.31456},
+ primaryClass = {astro-ph.EP}
+}
+```
 
 ## About
 

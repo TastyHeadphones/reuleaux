@@ -9,9 +9,15 @@ authors:
     given-names: Michael
 preferred-citation:
   type: article
-  title: "The Common Overlap of Three Disks: an Exact, Backward-stable and Fast Solution for Mutual Transits and Eclipses"
+  title: "An exact and fast solution for the common overlap of three disks in mutual transits and eclipses"
   authors:
     - family-names: Hippke
       given-names: Michael
-  status: in-prep
+    - family-names: Heller
+      given-names: René
   year: 2026
+  journal: "arXiv e-prints"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.31456"
+  url: "https://arxiv.org/abs/2611.31456"
