@@ -12,8 +12,11 @@
 
 Given any three circles, `reuleaux` returns the area (and centroid, boundary arcs and vertices) of the region that lies inside all of them. It is the missing building block for mutual transits and eclipses of planets, moons and stars, and for area-proportional Venn diagrams.
 
+> **Formally verified in Lean 4.** Every mathematical proposition, geometric identity, Green's-theorem area and centroid formula, Kahan Heron crossing identity, and Taylor remainder bound in the paper is machine-checked in Lean 4 (137 theorems across 12 modules, 0 `sorry`s, 0 custom axioms — built on Mathlib and [TauCeti](https://github.com/TauCetiProject/TauCeti)). See [`lean/`](lean/) for the complete proofs and axiom audit.
+
 ## Why it is useful
 
+- **Formally verified.** All theorems and exact formulas of the method—including the $V \in \{0,2,3,4\}$ five-topology proposition via convexity and the Jordan curve theorem, the Green's-theorem area and centroid decompositions for all topologies and reflex arcs, Kahan's crossing formula, and the Taylor series remainder bounds—are proved in Lean 4 ([`lean/README.md`](lean/README.md)).
 - **Complete.** One proof reduces the geometry to five topologies (empty, disk, lens, circular triangle, circular quadrilateral), resolved by a single directed walk along the boundary arcs. No case tree.
 - **Correct for arcs longer than π.** The classical closed forms (Fewell 2006) fail when the overlap contains more than half of a disk, by up to 66% of the area.
 - **Backward stable.** Against 50-digit references for 21,568 configurations (thin lenses, microscopic triangles, hierarchical star-planet-moon geometries), the error never exceeds 2.01 times the condition number times the unit roundoff.
